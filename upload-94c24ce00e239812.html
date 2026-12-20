@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raul · Editor de vídeo</title>
+<meta name="description" content="Raul, editor de vídeo para Reels, TikTok, Shorts e YouTube. Cortes dinâmicos, legendas animadas, motion e áudio limpo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap">
+<style>
+:root{--bg:#050505;--ink:#f2f2ef;--mute:#8a8a86;--line:#262626;--panel:#111}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav b{letter-spacing:.25em;font-size:14px}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:var(--mute);font-weight:500}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-block:56px}
+.kick{color:var(--mute);font-size:15px;margin:0 0 14px}
+.hero h1{font-size:clamp(38px,6vw,64px)}
+.hero h1 span{color:var(--mute)}
+.hero p.sub{font-size:17px;color:#c9c9c4;max-width:32em;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ink);color:#050505;font-weight:700;text-decoration:none;border:1px solid var(--ink)}
+.btn.alt{background:transparent;color:var(--ink);border-color:#444}
+.btn:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.phone{justify-self:center;width:min(100%,340px);aspect-ratio:9/16;border-radius:28px;overflow:hidden;border:1px solid #333;background:#000;box-shadow:0 30px 80px rgba(255,255,255,.06)}
+.phone video{display:block;width:100%;height:100%;object-fit:cover}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.label{color:var(--mute);font-size:13px;letter-spacing:.12em;margin:0 0 12px}
+section h2{font-size:clamp(30px,4.5vw,48px);max-width:16em}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;margin-top:36px;border-top:1px solid var(--line)}
+.why div{padding:22px 20px 22px 0;border-bottom:1px solid var(--line)}
+.why s{color:var(--mute);font-size:22px;font-weight:700}
+.why p{margin:8px 0 0;color:#bdbdb8}
+.svc{margin-top:36px;display:grid;gap:10px}
+.svc div{display:grid;grid-template-columns:3em minmax(0,1fr) minmax(0,1.4fr);gap:16px;align-items:baseline;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.svc i{font-style:normal;color:var(--mute);font-size:14px}
+.svc h3{font-size:22px}
+.svc p{margin:0;color:#bdbdb8}
+.flow{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}
+.flow div{display:flex;gap:14px;align-items:flex-start}
+.flow b{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center}
+.flow h3{font-size:24px}
+.flow p{margin:6px 0 0;color:#bdbdb8}
+.fmt{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.fmt span{border:1px solid #444;border-radius:999px;padding:6px 16px;color:#ddd;font-size:14px}
+.cta{text-align:center}
+.cta h2{margin:0 auto;font-size:clamp(34px,5.5vw,60px)}
+.cta h2 span{display:block;color:var(--mute);font-size:.5em;font-weight:700;letter-spacing:-.01em;margin-bottom:8px}
+.box{max-width:520px;margin:36px auto 0;border:1px solid var(--line);border-radius:16px;text-align:left}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.blank{color:var(--mute);font-style:italic}
+footer{padding:28px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:36px}.svc div{grid-template-columns:2.5em minmax(0,1fr)}.svc p{grid-column:2}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>RAUL</b><div class="links"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#contato">Contato</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<p class="kick">Prazer, Raul. Editor de vídeo.</p>
+<h1>Vídeos que prendem <span>do primeiro ao último segundo.</span></h1>
+<p class="sub">Você gravou um vídeo ótimo, e a pessoa pulou. Na maioria das vezes o problema não é o conteúdo. É a edição. Eu transformo o seu material bruto em um vídeo pronto pra postar.</p>
+<div class="btns"><a class="btn" href="#servicos">Ver serviços →</a><a class="btn alt" href="#video">Ver apresentação</a></div>
+</div>
+<div class="phone" id="video"><video src="upload-2d26b5166998c7bc.mp4" poster="upload-8e4e87296ce35334.jpg" controls playsinline preload="metadata" aria-label="Vídeo de apresentação do Raul, editor de vídeo"></video></div>
+</div></header>
+
+<section><div class="wrap">
+<p class="label">POR QUE AS PESSOAS PULAM</p>
+<h2>Três coisas fazem alguém passar o seu vídeo em segundos.</h2>
+<div class="why" id="why"></div>
+</div></section>
+
+<section id="servicos"><div class="wrap">
+<p class="label">O QUE EU FAÇO</p>
+<h2>Do bruto ao pronto pra postar.</h2>
+<div class="svc" id="svc"></div>
+<div class="fmt"><span>Reels</span><span>TikTok</span><span>Shorts</span><span>YouTube</span></div>
+</div></section>
+
+<section id="como"><div class="wrap">
+<p class="label">3 PASSOS</p>
+<h2>Simples assim.</h2>
+<div class="flow" id="flow"></div>
+</div></section>
+
+<section class="cta" id="contato"><div class="wrap">
+<h2><span>Seu próximo vídeo</span>pode ser o que viraliza.</h2>
+<!-- ===== CONTATO: para mostrar seu contato, apague as linhas "<!--" e "-->" em volta do bloco abaixo e troque:
+     SEU_USUARIO = seu @ do Instagram sem o @ ; 55DDDNUMERO = WhatsApp com 55 + DDD, só números
+<div class="box">
+<div class="row"><b>Instagram</b><a href="https://instagram.com/SEU_USUARIO">@SEU_USUARIO</a></div>
+<div class="row"><b>WhatsApp</b><a href="https://wa.me/55DDDNUMERO">Chamar no WhatsApp</a></div>
+</div>
+===== fim do contato ===== -->
+</div></section>
+
+<footer><div class="wrap">Raul · Editor de vídeo</div></footer>
+
+<script>
+{
+const why=[["Começo lento","Se os primeiros segundos não prendem, a pessoa rola o feed antes do seu assunto aparecer."],["Áudio ruim","Chiado, volume baixo ou fala abafada fazem a pessoa desistir, mesmo com uma boa imagem."],["Sem legenda","Muita gente assiste sem som. Sem legenda, o vídeo não é entendido."]];
+const svc=[["01","Cortes dinâmicos","Ritmo rápido, sem pausas mortas, com começo que segura a atenção."],["02","Legendas animadas","Texto que acompanha a fala e destaca o que importa, no estilo dos vídeos curtos."],["03","Motion","Títulos, transições e textos animados para dar movimento ao vídeo."],["04","Áudio limpo","Fala clara e volume equilibrado, com trilha e efeitos no lugar certo."]];
+const flow=[["1","Você envia","Manda o material gravado e conta onde o vídeo vai ser postado."],["2","Eu edito","Corto, legendo, animo e acerto o áudio."],["3","Você posta","Recebe o vídeo pronto, no formato certo pra cada rede."]];
+const $=i=>document.getElementById(i);
+$('why').innerHTML=why.map(([t,d])=>`<div><s>${t}</s><p>${d}</p></div>`).join('');
+$('svc').innerHTML=svc.map(([n,t,d])=>`<div><i>${n}</i><h3>${t}</h3><p>${d}</p></div>`).join('');
+$('flow').innerHTML=flow.map(([n,t,d])=>`<div><b>${n}</b><div><h3>${t}</h3><p>${d}</p></div></div>`).join('');
+}
+</script>
+</body>
+</html>
